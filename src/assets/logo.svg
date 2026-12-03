@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="almuhandisBg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065f46" />
+      <stop offset="55%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="almuhandisAccent" x1="34" y1="30" x2="94" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#a7f3d0" />
+    </linearGradient>
+    <linearGradient id="goldRing" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="50%" stop-color="#a7f3d0" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="64" cy="64" r="62" fill="url(#almuhandisBg)" />
+  <circle cx="64" cy="64" r="55" stroke="url(#goldRing)" stroke-width="2.5" stroke-opacity="0.7" />
+  <circle cx="64" cy="64" r="49" stroke="#ffffff" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="4 4" />
+
+  <!-- Architectural geometric monogram for المهندس (Al-Muhandis) -->
+  <path
+    d="M32 88V44L48 64L64 40L80 64L96 44V88"
+    stroke="url(#almuhandisAccent)"
+    stroke-width="7.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M64 26L71 34L64 40L57 34Z"
+    fill="#fbbf24"
+  />
+  <path
+    d="M28 95H100"
+    stroke="#34d399"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="88" r="3.5" fill="#fbbf24" />
+  <circle cx="96" cy="88" r="3.5" fill="#fbbf24" />
+</svg>
